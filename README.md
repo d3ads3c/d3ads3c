@@ -40,7 +40,7 @@
     <img src="https://skillicons.dev/icons?i=nestjs,fastapi,express,nextjs,react,reactivex" />
   </kbd>
   <kbd>
-    <kbd>Outros</kbd>
+    <kbd>Others</kbd>
     <br>
     <br>
     <img src="https://skillicons.dev/icons?i=linux,debian,mongodb,mysql,postgres,nginx,postman" />
@@ -48,13 +48,4 @@
   <br>
 </div>
 <br/>
-<div align="center">
-  <a href="https://github.com/d3ads3c">
-  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=d3ads3c&show_icons=true&theme=merko"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d3ads3c&layout=compact&langs_count=7&theme=merko"/>
-  </a>
-</div>
-
-<br>
-<br>
 
